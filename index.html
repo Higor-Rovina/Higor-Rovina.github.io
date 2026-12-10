@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higor Rovina · Portfólio Criativo · Marketing</title>
+<meta name="description" content="Higor Rovina, estudante de Marketing. Pesquisa, dados, eventos e marketing digital, com IA como parceira.">
+<meta property="og:title" content="Higor Rovina · Portfólio Criativo">
+<meta property="og:description" content="Transformo referências, curiosidade e boas ideias em projetos com personalidade.">
+<meta property="og:image" content="assets/higor.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#EE3A3F; --purple:#5B3FE0; --cream:#F4EFE4; --lime:#C9F03D; --lav:#B9A7F6; --ink:#141414;
+  --serif:"DM Serif Display",Georgia,serif; --black:"Archivo Black",Impact,sans-serif; --mono:"Space Mono",ui-monospace,Consolas,monospace;
+  --sh:6px 6px 0 var(--ink);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--red);color:var(--ink);font-family:var(--mono);font-size:15px;line-height:1.65;padding:22px 22px 60px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--lime)}
+
+/* ===== janela de navegador ===== */
+.window{max-width:1180px;margin:0 auto;background:var(--cream);border:3px solid var(--ink);border-radius:22px;box-shadow:14px 14px 0 var(--ink);overflow:clip}
+.bar{position:sticky;top:0;z-index:20;background:var(--purple);border-bottom:3px solid var(--ink);display:flex;align-items:center;gap:12px;padding:12px 18px}
+.tab{background:var(--cream);border:2.5px solid var(--ink);border-radius:999px;padding:5px 16px;font-weight:700;font-size:13px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tab i{width:12px;height:12px;border-radius:50%;background:var(--red);display:inline-block}
+.url{flex:1;min-width:0;background:var(--cream);border:2.5px solid var(--ink);border-radius:999px;padding:5px 16px;font-size:12.5px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;text-transform:uppercase;overflow:hidden}
+.url span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.url b{color:#8dbf00;font-size:18px;line-height:1}
+.url:hover{background:#fff}
+.dots{display:flex;gap:8px}
+.dots i{width:13px;height:13px;border-radius:50%;border:2px solid var(--ink);display:block}
+.dots i:nth-child(1){background:var(--cream)}.dots i:nth-child(2){background:var(--red)}.dots i:nth-child(3){background:var(--lime)}
+.nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:12px 18px;border-bottom:3px solid var(--ink);background:var(--cream)}
+.nav a{text-decoration:none;font-size:12.5px;font-weight:700;text-transform:uppercase;display:flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;border-radius:8px}
+.nav a em{font-style:normal;width:24px;height:24px;border:2px solid var(--ink);display:grid;place-items:center;font-size:12px}
+.nav a:nth-child(3n+1) em{background:var(--red);color:#fff}.nav a:nth-child(3n+2) em{background:var(--lime)}.nav a:nth-child(3n) em{background:var(--purple);color:#fff}
+.nav a:hover{background:#fff}
+.nav .quick{margin-left:auto}
+
+/* ===== utilitários ===== */
+section{padding:90px 60px;position:relative;border-bottom:3px dashed rgba(20,20,20,.18)}
+.wrap{max-width:1000px;margin:0 auto;position:relative}
+.label{display:inline-block;font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:14px}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,74px);line-height:1;display:inline-block;padding:6px 18px 4px;border-left:4px solid var(--purple);position:relative;margin-bottom:34px}
+.h2::after{content:"";position:absolute;right:-7px;bottom:-7px;width:11px;height:11px;border-radius:50%;background:var(--purple)}
+.h2.lav{background:var(--lav)}.h2.lime{background:#dff28f}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-weight:700;font-size:13.5px;text-transform:uppercase;text-decoration:none;border:2.5px solid var(--ink);padding:12px 20px;border-radius:999px;box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s;background:var(--cream);color:var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ink{background:var(--ink);color:var(--cream)}.btn.lime{background:var(--lime)}.btn.red{background:var(--red);color:#fff}
+.chip{display:inline-block;border:2.5px solid var(--ink);border-radius:999px;padding:3px 13px;font-size:12px;font-weight:700;text-transform:uppercase;box-shadow:3px 3px 0 var(--ink)}
+.c-red{background:var(--red);color:#fff}.c-lime{background:var(--lime)}.c-pur{background:var(--purple);color:#fff}
+.card{border:3px solid var(--ink);box-shadow:var(--sh);padding:22px}
+.star{position:absolute;pointer-events:none;z-index:0}
+.star svg{width:100%;height:100%;display:block}
+.spin{animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ===== hero ===== */
+.hero{padding:70px 60px 80px;text-align:center;overflow:hidden}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.hero h1{font-weight:400;line-height:.9;position:relative;display:inline-block}
+.hero h1 .l1{font-family:var(--serif);font-size:clamp(56px,11vw,140px);background:var(--lav);display:inline-block;padding:6px 26px 0;border-left:5px solid var(--purple);position:relative}
+.hero h1 .l1::after{content:"";position:absolute;right:-9px;bottom:-9px;width:15px;height:15px;border-radius:50%;background:var(--purple)}
+.hero h1 .l2{display:block;font-family:var(--black);font-size:clamp(64px,13.5vw,176px);letter-spacing:-.02em;position:relative;z-index:1;margin-top:6px}
+.hero .s1{width:150px;height:150px;left:-70px;bottom:-30px;z-index:-1}
+.hero .cursor{position:absolute;right:-48px;bottom:8px;width:52px;z-index:2}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:46px;text-align:left}
+.hello{display:flex;align-items:center;gap:14px;font-family:var(--serif);font-size:24px;line-height:1.05}
+.hello small{display:block;font-family:var(--mono);font-size:13px;text-transform:uppercase}
+.bubble{background:var(--lime);border:3px solid var(--ink);box-shadow:var(--sh);padding:16px 22px;font-weight:700;font-size:13.5px;text-transform:uppercase;max-width:380px;text-align:center;position:relative}
+.bubble::before{content:"";position:absolute;top:-17px;left:50%;width:26px;height:26px;background:var(--lime);border-left:3px solid var(--ink);border-top:3px solid var(--ink);transform:translateX(-50%) rotate(45deg)}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:50px}
+
+/* ===== números ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.stat{padding:30px 26px;border-right:3px solid var(--ink)}
+.stat:last-child{border-right:0}
+.stat:nth-child(1){background:var(--lime)}.stat:nth-child(2){background:var(--cream)}.stat:nth-child(3){background:var(--lav)}.stat:nth-child(4){background:var(--cream)}
+.stat strong{font-family:var(--black);font-size:clamp(38px,4.6vw,58px);line-height:1;display:block;margin-bottom:10px}
+.stat span{font-size:13px;display:block;line-height:1.45}
+
+/* ===== faixa ===== */
+.marquee{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--black);font-size:26px;letter-spacing:.02em}
+.marquee div{display:inline-block;animation:mq 28s linear infinite}
+.marquee b{color:var(--red);margin:0 22px;font-weight:400}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ===== sobre ===== */
+.about{display:grid;grid-template-columns:1.35fr .9fr;gap:60px;align-items:center}
+.about p{font-size:16px;margin-bottom:18px}
+.about p strong{background:var(--lime);padding:0 4px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.facts span{border:2px solid var(--ink);border-radius:8px;padding:4px 12px;font-size:12.5px;background:#fff}
+.photo{position:relative;justify-self:center;width:min(330px,100%)}
+.photo .frame{position:relative;z-index:1;border:4px solid var(--ink);background:var(--lime);padding:12px;box-shadow:10px 10px 0 var(--purple);transform:rotate(2.5deg);transition:transform .3s}
+.photo:hover .frame{transform:rotate(-1deg)}
+.photo img{aspect-ratio:4/5;object-fit:cover;width:100%;border:3px solid var(--ink)}
+.photo figcaption{font-family:var(--serif);font-size:34px;text-align:center;margin-top:6px;line-height:1}
+.photo .s1{width:130px;height:130px;right:-50px;top:-50px}
+.photo .s2{width:90px;height:90px;left:-45px;bottom:30px}
+
+/* ===== trajetória ===== */
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;counter-reset:t}
+.timeline::before{content:"";position:absolute;left:6%;right:6%;top:19px;border-top:3px dashed var(--ink);z-index:0}
+.step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.step .pill{border:3px solid var(--ink);border-radius:999px;padding:6px 18px;font-weight:700;font-size:13px;text-transform:uppercase;box-shadow:4px 4px 0 var(--ink);margin-bottom:22px}
+.step .box{border:3px solid var(--ink);padding:16px 14px;font-size:13.5px;line-height:1.5;box-shadow:var(--sh);flex:1;width:100%;transition:transform .2s}
+.step:hover .box{transform:translateY(-6px) rotate(-1deg)}
+.step:nth-child(3n+1) .pill,.step:nth-child(3n+1) .box{background:var(--red);color:#fff}
+.step:nth-child(3n+2) .pill,.step:nth-child(3n+2) .box{background:var(--purple);color:#fff}
+.step:nth-child(3n) .pill,.step:nth-child(3n) .box{background:var(--lime)}
+.step .yr{display:block;font-size:11px;text-transform:uppercase;opacity:.8;margin-bottom:6px;letter-spacing:.06em}
+.step.now .box{outline:3px dashed var(--ink);outline-offset:6px}
+
+/* ===== visão e missão ===== */
+.vm{display:grid;grid-template-columns:.95fr 1.1fr;gap:46px;align-items:center}
+.vm .pic{position:relative}
+.vm .pic img{border:4px solid var(--ink);box-shadow:10px 10px 0 var(--lime);outline:10px solid var(--red);outline-offset:-4px}
+.vm .pic .s1{width:110px;height:110px;left:-45px;top:-40px}
+.vm .pic .s2{width:90px;height:90px;right:-35px;bottom:-35px}
+.vm .cards{display:grid;gap:22px}
+.vm .card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;margin-bottom:10px}
+.vm .card:nth-child(1){background:#fff}.vm .card:nth-child(2){background:var(--lav)}
+
+/* ===== habilidades ===== */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.skills .card h3{font-family:var(--mono);font-size:18px;text-transform:uppercase;text-align:center;margin-bottom:16px;letter-spacing:.04em}
+.skills .soft{background:var(--lime)}.skills .hard{background:var(--red);color:#fff}
+.skills li{list-style:none;padding:11px 0;border-top:2px dashed currentColor;display:grid;grid-template-columns:34px 1fr;gap:6px}
+.skills li b{display:block;text-transform:uppercase;font-size:13.5px}
+.skills li span{font-size:13.5px;line-height:1.5}
+.tools-title{font-family:var(--serif);font-size:36px;margin:64px 0 22px;display:flex;align-items:center;gap:14px}
+.tools-title::after{content:"";flex:1;border-top:3px solid var(--ink)}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tool{border:3px solid var(--ink);padding:18px;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s}
+.tool:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.tool:nth-child(3n+1){background:var(--lime)}.tool:nth-child(3n+2){background:var(--purple);color:#fff}.tool:nth-child(3n){background:var(--red);color:#fff}
+.tool h4{font-size:15px;text-transform:uppercase;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px}
+.tool h4 small{font-size:11px;border:2px solid currentColor;border-radius:999px;padding:0 8px;font-weight:700;white-space:nowrap}
+.tool p{font-size:13.5px;line-height:1.55}
+
+/* ===== projetos ===== */
+.cases{display:grid;gap:56px}
+.case{border:3px solid var(--ink);background:#fff;box-shadow:12px 12px 0 var(--ink);display:grid;grid-template-columns:1.1fr 1fr}
+.case-body{padding:34px 34px 30px}
+.case-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.case-num{font-family:var(--black);font-size:44px;line-height:1;-webkit-text-stroke:2px var(--ink);color:transparent}
+.case h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4vw,46px);line-height:1;margin-bottom:20px;background:#dff28f;display:inline-block;padding:4px 12px;border-left:4px solid var(--purple)}
+.case h5{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 6px;display:flex;align-items:center;gap:8px}
+.case h5::before{content:"";width:10px;height:10px;background:var(--red);border:2px solid var(--ink)}
+.case p,.case li{font-size:14px;line-height:1.6}
+.case ul{padding-left:0}
+.case li{list-style:none;padding-left:22px;position:relative;margin-bottom:5px}
+.case li::before{content:"✷";position:absolute;left:0;color:var(--purple);font-weight:700}
+.case-media{background:var(--cream);border-left:3px solid var(--ink);padding:26px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.case-media img{border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);width:100%;height:auto;object-fit:cover;cursor:zoom-in;transition:transform .2s}
+.gal img{height:100%}
+.case-media img:hover{transform:scale(1.02)}
+.case-media figcaption{font-size:12.5px;font-weight:700}
+.result{display:flex;align-items:center;gap:18px;background:var(--ink);color:var(--cream);padding:16px 20px;margin-top:22px}
+.result strong{font-family:var(--black);font-size:48px;line-height:1;color:var(--lime);white-space:nowrap}
+.result span{font-size:13.5px;line-height:1.45}
+.bars{display:grid;gap:10px;margin-top:6px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 46px;gap:10px;align-items:center;font-size:12.5px}
+.bar-track{height:18px;border:2px solid var(--ink);background:var(--cream)}
+.bar-fill{height:100%;width:0;background:var(--purple);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.bar-row.hl .bar-fill{background:var(--red)}
+.bar-row b{text-align:right}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gal .tall{grid-row:span 2;height:100%}
+
+/* ===== contato ===== */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.c-list{display:grid;gap:20px}
+.c-item{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center;text-decoration:none}
+.c-item em{font-style:normal;width:48px;height:48px;border:3px solid var(--ink);display:grid;place-items:center;font-weight:700;font-size:20px;box-shadow:4px 4px 0 var(--ink)}
+.c-item:nth-child(1) em{background:var(--red);color:#fff}.c-item:nth-child(2) em{background:var(--lime)}.c-item:nth-child(3) em{background:var(--purple);color:#fff}
+.c-item small{display:block;font-family:var(--serif);font-size:22px;line-height:1}
+.c-item span{font-size:15px;text-decoration:underline;text-underline-offset:4px;word-break:break-all}
+.c-item:hover span{background:var(--lime)}
+.contact .msg{font-size:17px;line-height:1.6}
+.contact .msg .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+/* ===== fim ===== */
+.thanks{text-align:center;padding:90px 40px 70px;overflow:hidden;border-bottom:0}
+.thanks .t1{position:relative;z-index:1;font-family:var(--serif);font-size:clamp(56px,10vw,120px);line-height:.95;background:#dff28f;display:inline-block;padding:4px 24px 0;border-left:5px solid var(--purple)}
+.thanks .t2{font-family:var(--black);font-size:clamp(56px,11.5vw,150px);line-height:1;display:block;position:relative;z-index:1}
+.thanks .s1{width:140px;height:140px;right:8%;top:42%}
+.thanks .s2{width:110px;height:110px;left:9%;bottom:12%}
+.credit{text-align:center;font-size:12px;padding:16px;border-top:3px solid var(--ink);background:var(--purple);color:var(--cream)}
+.credit a{color:var(--lime)}
+
+/* ===== versão rápida (recrutador) ===== */
+dialog{border:3px solid var(--ink);box-shadow:14px 14px 0 var(--ink);background:var(--cream);color:var(--ink);max-width:760px;width:calc(100% - 32px);padding:0;margin:auto;border-radius:16px}
+dialog::backdrop{background:rgba(91,63,224,.55);backdrop-filter:blur(3px)}
+.dlg-bar{background:var(--purple);border-bottom:3px solid var(--ink);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dlg-bar .tab{font-size:12px}
+.x{width:34px;height:34px;border:2.5px solid var(--ink);border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:16px;cursor:pointer;font-family:var(--mono)}
+.dlg{padding:28px 30px 30px;display:grid;gap:18px}
+.dlg-head{display:flex;gap:18px;align-items:center}
+.dlg-head img{width:84px;height:84px;object-fit:cover;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--lime)}
+.dlg-head h2{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1}
+.dlg-head p{font-size:13.5px}
+.dlg h6{font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;background:var(--lime);display:inline-block;padding:0 6px;border:2px solid var(--ink)}
+.dlg ul{padding-left:20px;font-size:13.5px}
+.dlg .row{display:flex;flex-wrap:wrap;gap:8px}
+.dlg .row span{border:2px solid var(--ink);border-radius:6px;padding:2px 10px;font-size:12.5px;background:#fff}
+.dlg .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.dlg .btn{padding:9px 16px;font-size:12.5px}
+
+/* zoom de imagem */
+.zoom{position:fixed;inset:0;background:rgba(20,20,20,.85);display:none;place-items:center;z-index:100;padding:30px;cursor:zoom-out}
+.zoom.on{display:grid}
+.zoom img{max-height:90vh;max-width:95vw;border:4px solid var(--cream);box-shadow:10px 10px 0 var(--red)}
+
+/* animação de entrada */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ===== responsivo ===== */
+@media (max-width:980px){
+  section{padding:70px 28px}
+  .hero{padding:50px 24px 60px}
+  .stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:3px solid var(--ink)}
+  .about,.vm,.contact,.skills{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr;gap:26px}
+  .timeline::before{left:50%;right:auto;top:0;bottom:0;border-top:0;border-left:3px dashed var(--ink)}
+  .tools{grid-template-columns:1fr 1fr}
+  .case{grid-template-columns:1fr}
+  .case-media{border-left:0;border-top:3px solid var(--ink)}
+  .hero-foot{flex-direction:column;align-items:center;text-align:center}
+}
+@media (max-width:640px){
+  body{padding:10px 10px 40px;font-size:14px}
+  .window{border-radius:14px;box-shadow:7px 7px 0 var(--ink)}
+  .url,.dots{display:none}
+  .bar{justify-content:space-between}
+  .nav{gap:2px;padding:10px}.nav a span{display:none}.nav .quick{margin-left:auto}
+  .nav a.quick span{display:inline}
+  .tools{grid-template-columns:1fr}
+  .case-body{padding:24px 20px}.case-media{padding:18px}
+  .bar-row{grid-template-columns:1fr 46px}.bar-row .bar-track{grid-column:1/-1;grid-row:2}
+  .hero h1 .l1{font-size:12vw;padding:4px 12px 0}
+  .hero h1 .l2{font-size:11.6vw}
+  .thanks{padding:70px 16px 60px}
+  .thanks .t1{font-size:13vw}.thanks .t2{font-size:11.4vw}
+  .thanks .s1{width:70px;height:70px;right:3%;top:auto;bottom:30%}.thanks .s2{width:60px;height:60px;left:3%;bottom:6%}
+  .hero .cursor{display:none}.hero .s1{width:90px;height:90px;left:-30px}
+  .result{flex-direction:column;align-items:flex-start;gap:6px}
+  .result strong{font-size:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="burst" viewBox="0 0 100 100"><polygon points="50.0,0.0 56.7,20.8 71.7,5.0 68.7,26.5 89.1,18.8 77.0,37.0 98.7,38.9 80.0,50.0 98.7,61.1 77.0,63.0 89.1,81.2 68.7,73.5 71.7,95.0 56.7,79.2 50.0,100.0 43.3,79.2 28.3,95.0 31.3,73.5 10.9,81.2 23.0,63.0 1.3,61.1 20.0,50.0 1.3,38.9 23.0,37.0 10.9,18.8 31.3,26.5 28.3,5.0 43.3,20.8"/></symbol>
+  <symbol id="ccc" viewBox="0 0 120 60"><g fill="none" stroke-width="14"><path d="M44 8 A22 22 0 1 0 44 52" stroke="#5B3FE0"/><path d="M70 8 A22 22 0 1 0 70 52" stroke="#EE3A3F"/><path d="M96 8 A22 22 0 1 0 96 52" stroke="#C9F03D"/></g></symbol>
+</svg>
+
+<div class="window">
+
+  <!-- barra do "navegador" -->
+  <header class="bar">
+    <div class="tab"><i></i>PORTFÓLIO - 2026</div>
+    <a class="url" href="https://www.linkedin.com/in/higor-rovina/" target="_blank" rel="noopener"><span>https://www.linkedin.com/in/higor-rovina/</span><b>★</b></a>
+    <div class="dots"><i></i><i></i><i></i></div>
+  </header>
+  <nav class="nav" aria-label="Seções">
+    <a href="#sobre"><em>1</em><span>Sobre mim</span></a>
+    <a href="#trajetoria"><em>2</em><span>Trajetória</span></a>
+    <a href="#visao"><em>3</em><span>Visão &amp; missão</span></a>
+    <a href="#habilidades"><em>4</em><span>Habilidades</span></a>
+    <a href="#projetos"><em>5</em><span>Projetos</span></a>
+    <a href="#contato"><em>6</em><span>Contato</span></a>
+    <button class="btn lime quick" data-open-quick type="button">⚡ <span>Versão rápida</span></button>
+  </nav>
+
+  <main>
+  <!-- HERO -->
+  <section class="hero" id="topo">
+    <div class="wrap">
+      <div class="chips">
+        <span class="chip c-red">Criar</span><span class="chip c-lime">Explorar</span><span class="chip c-pur">Imaginar</span>
+        <span class="chip c-red">Inspirar</span><span class="chip c-lime">Organizar</span><span class="chip c-pur">Comunicar</span>
+      </div>
+      <h1>
+        <span class="l1">PORTFÓLIO</span>
+        <span class="l2">CRIATIVO
+          <span class="star s1 spin" style="fill:var(--red)"><svg><use href="#burst"/></svg></span>
+          <svg class="cursor" viewBox="0 0 40 50" aria-hidden="true"><path d="M3 3 L3 40 L13 31 L20 47 L27 44 L20 28 L34 28 Z" fill="#fff" stroke="#141414" stroke-width="3" stroke-linejoin="round"/></svg>
+        </span>
+      </h1>
+      <div class="hero-foot">
+        <div class="hello"><svg width="62" height="32" aria-hidden="true"><use href="#ccc"/></svg><div><small>Prazer,</small>Higor | Marketing</div></div>
+        <p class="bubble">Transformo referências, curiosidade e boas ideias em projetos com personalidade.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn ink" href="#projetos">Ver projetos ↘</a>
+        <button class="btn lime" data-open-quick type="button">⚡ Versão rápida p/ recrutador</button>
+        <a class="btn" href="assets/portfolio-higor-rovina.pdf" download>Baixar PDF ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÚMEROS -->
+  <div class="stats rv">
+    <div class="stat"><strong data-count="400" data-prefix="~">~400</strong><span>pessoas entrevistadas presencialmente numa pesquisa de campo</span></div>
+    <div class="stat"><strong data-count="17" data-prefix="+" data-suffix="%">+17%</strong><span>nas vendas da padaria depois da nossa proposta de promoções</span></div>
+    <div class="stat"><strong data-count="3">3</strong><span>redes no plano de conteúdo da Fluir: Instagram, TikTok e Facebook</span></div>
+    <div class="stat"><strong data-count="1">1</strong><span>semestre no planejamento executivo de marketing de uma Empresa Júnior</span></div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div>
+    CRIAR<b>✷</b>EXPLORAR<b>✷</b>IMAGINAR<b>✷</b>INSPIRAR<b>✷</b>ORGANIZAR<b>✷</b>COMUNICAR<b>✷</b>CRIAR<b>✷</b>EXPLORAR<b>✷</b>IMAGINAR<b>✷</b>INSPIRAR<b>✷</b>ORGANIZAR<b>✷</b>COMUNICAR<b>✷</b>
+  </div></div>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="rv">
+        <span class="label">01 · Quem sou</span><br>
+        <h2 class="h2 lav">Sobre mim</h2>
+        <p>Oie, eu sou o Higor, estudante de Marketing, <strong>comunicativo, curioso e criativo</strong>. Quando algo chama a minha atenção, eu não sossego até entender de verdade.</p>
+        <p>Estou sempre em movimento, atrás de uma nova habilidade para aprender, e adoro transformar o que aprendo em apresentações no Canva ou no PowerPoint.</p>
+        <p>Na graduação, me apaixonei por <strong>entender o consumidor e usar dados para tomar decisões</strong>. Hoje quero crescer com marketing de eventos, marketing digital, métricas e dados. E, no meio disso tudo, vivo pensando em como simplificar processos, com a IA como parceira para fazer tudo mais rápido sem perder a qualidade.</p>
+        <div class="facts"><span>🎓 Estudante de Marketing</span><span>🎉 Eventos</span><span>📱 Marketing digital</span><span>📊 Métricas e dados</span><span>🤖 IA no dia a dia</span></div>
+      </div>
+      <figure class="photo rv">
+        <span class="star s1 spin" style="fill:var(--red)"><svg><use href="#burst"/></svg></span>
+        <span class="star s2" style="fill:var(--purple)"><svg><use href="#burst"/></svg></span>
+        <div class="frame">
+          <img src="assets/higor.jpg" alt="Foto de Higor Rovina" width="450" height="800">
+          <figcaption>EUUUU</figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TRAJETÓRIA -->
+  <section id="trajetoria">
+    <div class="wrap">
+      <div class="rv"><span class="label">02 · De onde vim</span><br><h2 class="h2 lime">Trajetória profissional</h2></div>
+      <div class="timeline">
+        <div class="step rv"><span class="pill">Início</span><div class="box"><span class="yr">Área fiscal</span>Comecei cuidando de notas, de detalhes e atendendo clientes.</div></div>
+        <div class="step rv"><span class="pill">Prática</span><div class="box"><span class="yr">Administrativo</span>Aprendi a organizar dados, simplificar processos e fazer prospecção de fornecedores.</div></div>
+        <div class="step rv"><span class="pill">Marketing</span><div class="box"><span class="yr">Graduação</span>Me apaixonei por entender o consumidor e influenciar escolhas com base em dados. Decidi seguir carreira e comecei a praticar.</div></div>
+        <div class="step rv"><span class="pill">Projetos</span><div class="box"><span class="yr">Na prática</span>Apliquei o marketing digital com métricas, dados e eventos, sempre buscando resultados reais.</div></div>
+        <div class="step now rv"><span class="pill">Atual</span><div class="box"><span class="yr">Hoje</span>Trabalho com pesquisa e dados e sigo estudando marketing e IA.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÃO E MISSÃO -->
+  <section id="visao">
+    <div class="wrap">
+      <div class="rv"><span class="label">03 · Pra onde vou</span><br><h2 class="h2 lav">Visão &amp; missão</h2></div>
+      <div class="vm">
+        <div class="pic rv">
+          <span class="star s1" style="fill:var(--red)"><svg><use href="#burst"/></svg></span>
+          <span class="star s2 spin" style="fill:var(--purple)"><svg><use href="#burst"/></svg></span>
+          <img src="assets/visao.jpg" alt="Mural com engrenagens e personagens em estilo cinema antigo" width="800" height="600" loading="lazy">
+        </div>
+        <div class="cards">
+          <div class="card rv"><h3>Missão</h3><p>Melhorar a vida das pessoas por meio do marketing, criando comunicações que aproximam, ajudam e facilitam o dia a dia, sempre simplificando processos e ensinando o que aprendo.</p></div>
+          <div class="card rv"><h3>Visão</h3><p>Crescer em eventos, marketing digital e dados, unindo criatividade e IA para criar experiências e resultados que façam diferença.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades">
+    <div class="wrap">
+      <div class="rv"><span class="label">04 · O que eu sei fazer</span><br><h2 class="h2 lime">Habilidades</h2></div>
+      <div class="skills">
+        <div class="card soft rv">
+          <h3>Soft skills</h3>
+          <ul>
+            <li>🎤<div><b>Comunicação</b><span>Gosto de explicar o que fiz de um jeito que qualquer pessoa entenda.</span></div></li>
+            <li>🔍<div><b>Curiosidade</b><span>Quando algo me interessa, vou fundo até entender de verdade.</span></div></li>
+            <li>💡<div><b>Criatividade</b><span>Adoro transformar ideias em apresentações e conteúdos.</span></div></li>
+            <li>🚀<div><b>Vontade de aprender</b><span>Estou sempre estudando algo novo.</span></div></li>
+            <li>🤝<div><b>Trabalho em equipe</b><span>Curto juntar pessoas e áreas diferentes para o projeto dar certo.</span></div></li>
+          </ul>
+        </div>
+        <div class="card hard rv">
+          <h3>Hard skills</h3>
+          <ul>
+            <li>📱<div><b>Marketing digital</b><span>Redes sociais, inbound marketing, personas.</span></div></li>
+            <li>🎉<div><b>Eventos</b><span>Planejamento e apresentação de resultados.</span></div></li>
+            <li>📊<div><b>Pesquisa e dados</b><span>Pesquisa de campo, matriz SWOT, CRM.</span></div></li>
+            <li>🗂️<div><b>Organização</b><span>Gestão de processos, documentos e planilhas.</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="tools-title rv">Ferramentas</h3>
+      <div class="tools">
+        <div class="tool rv"><h4>PowerPoint <small>apresentação</small></h4><p>Monto apresentações completas e conto o que foi feito de um jeito organizado. Foi assim que estruturei as estratégias de marketing dos meus principais projetos.</p></div>
+        <div class="tool rv"><h4>Excel <small>dados</small></h4><p>Minha base para organizar informações. Monto planilhas, acompanho dados e produzo relatórios que deixam o trabalho mais claro e ajudam a decidir com mais segurança.</p></div>
+        <div class="tool rv"><h4>Power BI <small>dados</small></h4><p>Transformo dados em painéis visuais, com gráficos e indicadores, para apresentar números de um jeito que qualquer pessoa entenda.</p></div>
+        <div class="tool rv"><h4>Meta Ads <small>anúncios</small></h4><p>Conheço anúncios no Instagram e no Facebook. Penso no público certo para cada campanha e olho os números para entender o que funciona e o que pode melhorar.</p></div>
+        <div class="tool rv"><h4>Google Analytics <small>métricas</small></h4><p>Acompanho números e entendo como o público se comporta. Para mim, dado bom é o que ajuda a descobrir o que funciona na comunicação.</p></div>
+        <div class="tool rv"><h4>IA <small>produtividade</small></h4><p>Uso como assistente para tirar dúvidas, ter ideias e simplificar processos. A IA é parceira para ganhar tempo, sempre com revisão para manter a qualidade.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="wrap">
+      <div class="rv"><span class="label">05 · Mão na massa</span><br><h2 class="h2 lav">Projetos</h2></div>
+      <div class="cases">
+
+        <!-- CASE 1 -->
+        <article class="case rv">
+          <div class="case-body">
+            <div class="case-top"><span class="case-num">01</span><span class="chip c-lime">Pesquisa &amp; dados</span><span class="chip c-pur">Trabalho em grupo</span></div>
+            <h3>Pesquisa de Campo · Padaria Yara</h3>
+            <h5>O desafio</h5>
+            <p>Entender o público da Padaria Yara e de 5 concorrentes na zona leste de São Paulo para propor melhorias.</p>
+            <h5>Como fizemos</h5>
+            <ul>
+              <li>Formulário aplicado presencialmente a cerca de 400 pessoas, com perguntas sobre perfil, hábitos, gastos e frequência.</li>
+              <li>Análise dos dados no Excel, com cruzamento de perguntas e gráficos.</li>
+              <li>Análise SWOT da Padaria Yara.</li>
+            </ul>
+            <h5>Descobertas</h5>
+            <div class="bars">
+              <div class="bar-row"><span>Vão a pé</span><div class="bar-track"><div class="bar-fill" data-w="56"></div></div><b>56%</b></div>
+              <div class="bar-row"><span>Gastam R$ 16–30</span><div class="bar-track"><div class="bar-fill" data-w="42"></div></div><b>42%</b></div>
+              <div class="bar-row"><span>Preferem a Requinte</span><div class="bar-track"><div class="bar-fill" data-w="38"></div></div><b>38%</b></div>
+              <div class="bar-row hl"><span>Preferem a Yara (2ª)</span><div class="bar-track"><div class="bar-fill" data-w="24"></div></div><b>24%</b></div>
+            </div>
+            <h5>Nossa proposta</h5>
+            <p>Um cronograma semanal de promoções, com um produto em oferta por dia, escolhido entre os que vendem menos naquele dia. Exemplo: a <b>"Terça da Mortadela"</b>.</p>
+            <div class="result"><strong>+17%</strong><span>Voltamos à padaria um tempo depois e as vendas tinham aumentado 17%.</span></div>
+          </div>
+          <figure class="case-media">
+            <img src="assets/padaria-planilha.jpg" alt="Planilha e gráficos da pesquisa de campo" width="871" height="453" loading="lazy">
+            <figcaption>Planilha com os dados pesquisados</figcaption>
+          </figure>
+        </article>
+
+        <!-- CASE 2 -->
+        <article class="case rv">
+          <div class="case-body">
+            <div class="case-top"><span class="case-num">02</span><span class="chip c-red">Marketing digital</span><span class="chip c-lime">Estratégia</span></div>
+            <h3>Fluir Massoterapia</h3>
+            <h5>O desafio</h5>
+            <p>Criar a estratégia de marketing da Fluir Massoterapia, um espaço de bem-estar na zona leste de São Paulo, com três metas: ser encontrada, passar confiança e facilitar o agendamento.</p>
+            <h5>O que entreguei</h5>
+            <ul>
+              <li>2 personas com perfil, hábitos e comportamento digital.</li>
+              <li>Estratégia de postagens para Instagram, TikTok e Facebook, com legendas e hashtags.</li>
+              <li>Plano de publicações para educar, inspirar e conquistar o público.</li>
+              <li>Conteúdo de blog com funil de inbound marketing.</li>
+              <li>Plano de uso do vídeo de apresentação do espaço.</li>
+            </ul>
+          </div>
+          <div class="case-media">
+            <div class="gal">
+              <img class="tall" src="assets/fluir-instagram.jpg" alt="Perfil da Fluir Massoterapia no Instagram" width="388" height="800" loading="lazy">
+              <img src="assets/fluir-blog.jpg" alt="Conteúdo de blog para inbound marketing" width="478" height="290" loading="lazy">
+              <img src="assets/fluir-apresentacao.jpg" alt="Higor apresentando a estratégia da Fluir" width="335" height="334" loading="lazy">
+            </div>
+            <figcaption>Visão estratégica da Fluir Massoterapia</figcaption>
+          </div>
+        </article>
+
+        <!-- CASE 3 -->
+        <article class="case rv">
+          <div class="case-body">
+            <div class="case-top"><span class="case-num">03</span><span class="chip c-pur">Eventos</span><span class="chip c-red">Liderança</span></div>
+            <h3>Fora da caixa · Empresa Júnior</h3>
+            <h5>O contexto</h5>
+            <p>Empresa Júnior de eventos educacionais na Espro. Durante um semestre inteiro, planejamos e divulgamos eventos para incentivar e conscientizar estudantes sobre temas importantes.</p>
+            <h5>Meu papel</h5>
+            <p>Fiz parte do time de Marketing como <b>Planejador Executivo</b> e fiquei responsável por tudo o que a equipe de marketing fez no semestre, inclusive a apresentação dos resultados.</p>
+            <h5>O que aprendi</h5>
+            <ul>
+              <li>Planejar eventos em equipe e trabalhar junto com outras áreas.</li>
+              <li>Organizar o que foi feito para contar de forma clara.</li>
+              <li>Falar com segurança e transformar resultados numa história fácil de entender.</li>
+            </ul>
+          </div>
+          <figure class="case-media">
+            <img src="assets/espro-apresentacao.jpg" alt="Higor apresentando os resultados do marketing" width="981" height="775" loading="lazy">
+            <figcaption>Apresentando os resultados do Marketing</figcaption>
+          </figure>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="wrap">
+      <div class="rv"><span class="label">06 · Bora conversar</span><br><h2 class="h2 lav">Contato</h2></div>
+      <div class="contact">
+        <div class="c-list rv">
+          <a class="c-item" href="mailto:higorrovina@gmail.com"><em>1</em><div><small>E-mail</small><span>higorrovina@gmail.com</span></div></a>
+          <a class="c-item" href="https://wa.me/5511934830021" target="_blank" rel="noopener"><em>2</em><div><small>Telefone / WhatsApp</small><span>(11) 93483-0021</span></div></a>
+          <a class="c-item" href="https://www.linkedin.com/in/higor-rovina/" target="_blank" rel="noopener"><em>3</em><div><small>LinkedIn</small><span>linkedin.com/in/higor-rovina</span></div></a>
+        </div>
+        <div class="msg rv">
+          <p>Estou aberto a novas conexões, projetos e oportunidades. Se você procura alguém para trocar ideias e construir algo interessante, vamos conversar.</p>
+          <div class="btns">
+            <button class="btn ink" type="button" id="copy">Copiar e-mail</button>
+            <a class="btn lime" href="https://wa.me/5511934830021" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIM -->
+  <section class="thanks">
+    <span class="star s1 spin" style="fill:var(--red)"><svg><use href="#burst"/></svg></span>
+    <span class="star s2 spin" style="fill:var(--purple)"><svg><use href="#burst"/></svg></span>
+    <div class="chips">
+      <span class="chip c-red">Criar</span><span class="chip c-lime">Explorar</span><span class="chip c-pur">Imaginar</span>
+      <span class="chip c-red">Inspirar</span><span class="chip c-lime">Organizar</span><span class="chip c-pur">Comunicar</span>
+    </div>
+    <span class="t1">MUITO</span>
+    <span class="t2">OBRIGADO</span>
+  </section>
+  </main>
+
+  <footer class="credit">Higor Rovina · Portfólio 2026</footer>
+</div>
+
+<!-- VERSÃO RÁPIDA -->
+<dialog id="quick" aria-labelledby="q-title">
+  <div class="dlg-bar"><div class="tab"><i></i>VERSÃO RÁPIDA · 30 SEGUNDOS</div><button class="x" type="button" data-close aria-label="Fechar">✕</button></div>
+  <div class="dlg">
+    <div class="dlg-head">
+      <img src="assets/higor.jpg" alt="">
+      <div><h2 id="q-title">Higor Rovina</h2><p>Estudante de Marketing · procura oportunidades em marketing de eventos, marketing digital, métricas e dados.</p></div>
+    </div>
+    <div><h6>Destaques</h6>
+      <ul>
+        <li>Pesquisa de campo com ~400 pessoas, análise no Excel e SWOT. A proposta de promoções levou a <b>+17% nas vendas</b> da padaria.</li>
+        <li>Estratégia digital completa para a Fluir Massoterapia: personas, plano de conteúdo para 3 redes e funil de inbound.</li>
+        <li>Planejador Executivo de Marketing numa Empresa Júnior de eventos (Espro) por um semestre, apresentando os resultados.</li>
+      </ul>
+    </div>
+    <div><h6>Ferramentas</h6><div class="row"><span>Excel</span><span>Power BI</span><span>PowerPoint</span><span>Canva</span><span>Meta Ads</span><span>Google Analytics</span><span>IA</span></div></div>
+    <div><h6>Pontos fortes</h6><div class="row"><span>Comunicação</span><span>Curiosidade</span><span>Criatividade</span><span>Vontade de aprender</span><span>Trabalho em equipe</span></div></div>
+    <div class="btns">
+      <a class="btn ink" href="mailto:higorrovina@gmail.com">E-mail</a>
+      <a class="btn lime" href="https://wa.me/5511934830021" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://www.linkedin.com/in/higor-rovina/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn red" href="assets/portfolio-higor-rovina.pdf" download>PDF ↓</a>
+    </div>
+  </div>
+</dialog>
+
+<div class="zoom" id="zoom" role="dialog" aria-label="Imagem ampliada"><img alt=""></div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // entrada das seções + barras + contadores
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      el.classList.add('in');
+      el.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.w + '%');
+      el.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(el);
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.rv').forEach((el, i) => {
+    el.style.transitionDelay = (i % 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  function countUp(el) {
+    const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+    if (reduce) { el.textContent = pre + end + suf; return; }
+    const t0 = performance.now(), dur = 1300;
+    const tick = (t) => {
+      const p = Math.min(1, (t - t0) / dur), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      el.textContent = pre + v + suf;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  // versão rápida
+  const dlg = document.getElementById('quick');
+  document.querySelectorAll('[data-open-quick]').forEach(b => b.addEventListener('click', () => dlg.showModal()));
+  dlg.querySelector('[data-close]').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  // copiar e-mail
+  const copy = document.getElementById('copy');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('higorrovina@gmail.com'); copy.textContent = 'Copiado ✓'; }
+    catch { location.href = 'mailto:higorrovina@gmail.com'; }
+    setTimeout(() => copy.textContent = 'Copiar e-mail', 2000);
+  });
+
+  // ampliar imagens dos projetos
+  const zoom = document.getElementById('zoom'), zImg = zoom.querySelector('img');
+  document.querySelectorAll('.case-media img').forEach(img => img.addEventListener('click', () => {
+    zImg.src = img.src; zImg.alt = img.alt; zoom.classList.add('on');
+  }));
+  zoom.addEventListener('click', () => zoom.classList.remove('on'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') zoom.classList.remove('on'); });
+})();
+</script>
+</body>
+</html>
